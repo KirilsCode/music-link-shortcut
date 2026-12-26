@@ -18,18 +18,21 @@ An Apple Shortcut for iPhone that converts track links between Spotify, Apple Mu
 2. Review the shortcut in the Shortcuts app and tap **Add Shortcut**.
 3. Open Control Center by swiping down from the top-right corner of the screen.
 4. Touch and hold an empty area, then tap **Add a Control**.
-5. Find the Shortcuts control, add it, and select this shortcut as its action.
+5. Search for Shortcuts and tap **Run Shortcut**.
+6. Tap **Choose** and select **Share music** from My Shortcuts.
+7. Finish editing Control Center. The new control is ready to use.
 
 Control Center customization requires a compatible iOS version. You can also run the shortcut directly from the Shortcuts app.
 
 ## How to use
 
-1. Copy a direct link to a track from a supported music service.
-2. Open Control Center and tap the shortcut.
-3. Select the destination service.
-4. Paste the converted link wherever you need it.
+1. Open Spotify, Apple Music, or YouTube Music and copy a direct link to a track.
+2. Open Control Center and tap **Share music**.
+3. Choose the music service you want to convert the link to.
+4. The shortcut sends the source link to Lynx and copies the converted link automatically.
+5. Paste the result wherever you need it.
 
-The shortcut reads the clipboard, sends the music link to Lynx for conversion, removes the additional attribution text from the result, and copies the new link to the clipboard.
+The converted link replaces the original link in your clipboard. The shortcut removes the extra Lynx attribution text from the copied result and does not open the Share sheet.
 
 ## Supported conversions
 
