@@ -14,15 +14,43 @@ An Apple Shortcut for iPhone that converts track links between Spotify, Apple Mu
 
 ## Installation
 
-1. Open the iCloud installation link on your iPhone.
-2. Review the shortcut in the Shortcuts app and tap **Add Shortcut**.
-3. Open Control Center by swiping down from the top-right corner of the screen.
-4. Touch and hold an empty area, then tap **Add a Control**.
-5. Search for Shortcuts and tap **Run Shortcut**.
-6. Tap **Choose** and select **Share music** from My Shortcuts.
-7. Finish editing Control Center. The new control is ready to use.
+[Install the shortcut via iCloud](https://www.icloud.com/shortcuts/0acc9bc6013841c6ba1630154381c173), review it in Shortcuts, and tap **Add Shortcut**.
 
-Control Center customization requires a compatible iOS version. You can also run the shortcut directly from the Shortcuts app.
+### Add to Control Center
+
+On a compatible iOS version, follow these steps after installing the shortcut.
+
+#### 1. Add a control
+
+Open Control Center, enter editing mode, and tap **Add a Control**.
+
+<img src="./IMG_7587.PNG" alt="Add a Control in Control Center" width="240">
+
+#### 2. Find Run Shortcut
+
+Search for Shortcuts and tap **Run Shortcut**.
+
+<img src="./IMG_7588.PNG" alt="Run Shortcut in the control picker" width="240">
+
+#### 3. Choose a shortcut
+
+Tap **Choose** in the Run Shortcut configuration.
+
+<img src="./IMG_7589.PNG" alt="Choose a shortcut for the control" width="240">
+
+#### 4. Select Share music
+
+Select **Share music** from My Shortcuts. If you renamed it, select your installed shortcut's name.
+
+<img src="./IMG_7590.PNG" alt="Share music selected in My Shortcuts" width="240">
+
+#### 5. Finish
+
+Exit editing mode. The Share music control is now available in Control Center.
+
+<img src="./IMG_7591.PNG" alt="Share music added to Control Center" width="240">
+
+You can also run the shortcut directly from the Shortcuts app.
 
 ## How to use
 
